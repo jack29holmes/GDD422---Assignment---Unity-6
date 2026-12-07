@@ -59,7 +59,7 @@ public class PlayerMovement2D : MonoBehaviour
 
     //Player Health - Added by Jack
     [SerializeField] private int maxHealth = 5;
-    int currentHealth;
+    int currentHealth = 1;
 
     private void Awake()
     {
@@ -75,7 +75,7 @@ public class PlayerMovement2D : MonoBehaviour
     //added by Jack
     private void Start()
     {
-        currentHealth = maxHealth;
+        //currentHealth = maxHealth;
     }
 
     private void OnEnable()
@@ -210,8 +210,8 @@ public class PlayerMovement2D : MonoBehaviour
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
     }
 
-    //Changes health
-    public void ChangeHealth(int health)
+    //Changes health - added by Jack
+    public void ChangeHealth (int health)
     {
         currentHealth = Mathf.Clamp(currentHealth + health, 0, maxHealth);
 
