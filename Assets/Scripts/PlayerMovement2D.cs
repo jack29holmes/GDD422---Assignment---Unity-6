@@ -13,6 +13,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Animator))]
 public class PlayerMovement2D : MonoBehaviour
 {
+
     // INPUT ACTIONS
 
     [SerializeField] private InputActionReference moveAction;
