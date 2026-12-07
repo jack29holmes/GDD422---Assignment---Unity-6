@@ -19,8 +19,11 @@ public class HealthController : MonoBehaviour
         
     }
 
-    //void ChangeHealth (int health)
-    //{
-     //   currentHealth = 
-   // }
+    //Changes health
+    void ChangeHealth (int health)
+    {
+        currentHealth = Mathf.Clamp(currentHealth + health, 0, maxHealth);
+
+        Debug.Log(currentHealth + "/" + maxHealth);
+    }
 }
