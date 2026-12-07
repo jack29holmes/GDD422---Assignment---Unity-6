@@ -5,7 +5,7 @@ public class EnemyController : MonoBehaviour
     //Collision Detection
     void OnTriggerEnter2D(Collider2D other)
     {
-        HealthController controller = other.Getcomponent<HealthController>();
+        PlayerMovement2D controller = other.Getcomponent<PlayerMovement2D>();
 
         Debug.Log("Object that entered the trigger: " + other);
 

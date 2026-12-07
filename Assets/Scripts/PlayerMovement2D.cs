@@ -13,7 +13,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Animator))]
 public class PlayerMovement2D : MonoBehaviour
 {
-
+   
     // INPUT ACTIONS
 
     [SerializeField] private InputActionReference moveAction;
@@ -57,6 +57,10 @@ public class PlayerMovement2D : MonoBehaviour
 
     public int FacingDirection { get; private set; } = 1;
 
+    //Player Health - Added by Jack
+    [SerializeField] private int maxHealth = 5;
+    int currentHealth;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -66,6 +70,12 @@ public class PlayerMovement2D : MonoBehaviour
 
         standingSize = playerCollider.size;
         standingOffset = playerCollider.offset;
+    }
+
+    //added by Jack
+    private void Start()
+    {
+        currentHealth = maxHealth;
     }
 
     private void OnEnable()
@@ -199,4 +209,13 @@ public class PlayerMovement2D : MonoBehaviour
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
     }
+
+    //Changes health
+    public void ChangeHealth(int health)
+    {
+        currentHealth = Mathf.Clamp(currentHealth + health, 0, maxHealth);
+
+        Debug.Log(currentHealth + "/" + maxHealth);
+    }
+
 }
