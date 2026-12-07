@@ -20,7 +20,7 @@ public class HealthController : MonoBehaviour
     }
 
     //Changes health
-    void ChangeHealth (int health)
+    public void ChangeHealth (int health)
     {
         currentHealth = Mathf.Clamp(currentHealth + health, 0, maxHealth);
 
