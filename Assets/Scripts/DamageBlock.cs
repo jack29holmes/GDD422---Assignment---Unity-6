@@ -7,7 +7,7 @@ public class EnemyController : MonoBehaviour
     {
         PlayerMovement2D controller = other.GetComponent<PlayerMovement2D>();
 
-        Debug.Log("Object that entered the trigger: " + other);
+        //Debug.Log("Object that entered the trigger: " + other);
 
         //Only works if the answer is not nothing
         if (controller != null)
