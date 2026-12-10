@@ -5,6 +5,9 @@ TextureImporter:
   - first:
       213: 5513486168930974754
     second: Helmet Soldier (Jump)_0
+  - first:
+      213: -774096489956489332
+    second: Helmet Soldier (Jump)_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,11 +124,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Helmet Soldier (Jump)_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87444ef75bd145f0800000000000000
+      internalID: -774096489956489332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4e142c9498a6182459930d3d7f298a6e
     internalID: 0
     vertices: []
     indices: 
@@ -136,6 +161,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Helmet Soldier (Jump)_0: 5513486168930974754
+      Helmet Soldier (Jump)_1: -774096489956489332
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
