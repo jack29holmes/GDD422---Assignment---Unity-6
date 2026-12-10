@@ -61,6 +61,11 @@ public class PlayerMovement2D : MonoBehaviour
     [SerializeField] private int maxHealth = 5;
     int currentHealth;
 
+    //Variables for damage Cooldown - Added by Jack
+    public float invincibleTime = 2.0f;
+    bool isInvincible;
+    float damageCooldown;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -72,7 +77,7 @@ public class PlayerMovement2D : MonoBehaviour
         standingOffset = playerCollider.offset;
     }
 
-    //added by Jack
+    //Setting Health at start - Added by Jack
     private void Start()
     {
         currentHealth = maxHealth;
@@ -110,6 +115,7 @@ public class PlayerMovement2D : MonoBehaviour
         moveInput = movement.x;
         crouchInput = movement.y < -0.5f;
 
+
         // FACE MOVEMENT DIRECTION
 
         if (moveInput > 0.1f) FacingDirection = 1;
@@ -117,6 +123,18 @@ public class PlayerMovement2D : MonoBehaviour
 
         if (characterSprite != null)
             characterSprite.flipX = spriteFacesRight ? FacingDirection < 0 : FacingDirection > 0;
+
+
+        //If Player is Invincible - Added by Jack
+
+        if (isInvincible)
+        {
+            damageCooldown -= Time.deltaTime;
+            if (damageCooldown < 0)
+            {
+                isInvincible = false;
+            }
+        }
     }
 
     private void FixedUpdate()
@@ -213,6 +231,15 @@ public class PlayerMovement2D : MonoBehaviour
     //Changes health - added by Jack
     public void ChangeHealth (int health)
     {
+        if (health < 0)
+        {
+            if (isInvincible)
+            {
+                return;
+            }
+            isInvincible = true;
+            damageCooldown = invincibleTime;
+        }
         currentHealth = Mathf.Clamp(currentHealth + health, 0, maxHealth);
 
         Debug.Log(currentHealth + "/" + maxHealth);
