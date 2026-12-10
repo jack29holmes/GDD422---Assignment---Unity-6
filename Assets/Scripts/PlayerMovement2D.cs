@@ -59,7 +59,7 @@ public class PlayerMovement2D : MonoBehaviour
 
     //Player Health - Added by Jack
     [SerializeField] private int maxHealth = 5;
-    int currentHealth = 1;
+    int currentHealth;
 
     private void Awake()
     {
@@ -75,7 +75,7 @@ public class PlayerMovement2D : MonoBehaviour
     //added by Jack
     private void Start()
     {
-        //currentHealth = maxHealth;
+        currentHealth = maxHealth;
     }
 
     private void OnEnable()

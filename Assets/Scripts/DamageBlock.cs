@@ -3,7 +3,7 @@ using UnityEngine;
 public class EnemyController : MonoBehaviour
 {
     //Collision Detection
-    void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerStay2D(Collider2D other)
     {
         PlayerMovement2D controller = other.GetComponent<PlayerMovement2D>();
 
@@ -12,8 +12,7 @@ public class EnemyController : MonoBehaviour
         //Only works if the answer is not nothing
         if (controller != null)
         {
-            controller.ChangeHealth(1);
-            Destroy(gameObject);
+            controller.ChangeHealth(-1);
         }
     }
 }
