@@ -51,7 +51,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 35a9a8c2d389ec94d9559c909dc7f78e, type: 2}
+  m_Motion: {fileID: 7400000, guid: 2896cc2b4d08e3945bbfe0fa81dd709b, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -78,7 +78,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 337aca18c68d67646a107e46130db6da, type: 2}
+  m_Motion: {fileID: 7400000, guid: e3dd2e21f9aff1f459930ee29fdab5d5, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -350,7 +350,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Player_Landing_Anim
-  m_Speed: 0.5
+  m_Speed: 1.4
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -413107899833394010}
@@ -364,7 +364,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: a3f5492af59187641a9e3af7d9f09051, type: 2}
+  m_Motion: {fileID: 7400000, guid: c4d356b4d661ce146ba41f268170a1cb, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -439,13 +439,13 @@ AnimatorState:
   m_Mirror: 0
   m_SpeedParameterActive: 0
   m_MirrorParameterActive: 0
-  m_CycleOffsetParameterActive: 0
+  m_CycleOffsetParameterActive: 1
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 3fb88970f947d5948be23d40f0152894, type: 2}
+  m_Motion: {fileID: 7400000, guid: 352a6701d13ce5f43b1991e12303a737, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
-  m_CycleOffsetParameter: 
+  m_CycleOffsetParameter: Speed
   m_TimeParameter: 
 --- !u!1102 &7490579452319761246
 AnimatorState:
@@ -470,7 +470,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: c4d3b255e9672a04faebbbc18bcaaab5, type: 2}
+  m_Motion: {fileID: 7400000, guid: 7258884993e7d234e91be56c00e25a14, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
