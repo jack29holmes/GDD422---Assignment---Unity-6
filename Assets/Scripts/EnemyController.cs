@@ -39,4 +39,15 @@ public class EnemyController : MonoBehaviour
         position.x = position.x + speed * direction * Time.deltaTime;
         rigidbody2d.MovePosition(position);
     }
+
+    //Damaging the Player
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        PlayerMovement2D player = other.gameObject.GetComponent<PlayerMovement2D>();
+        
+        if (player != null)
+        {
+            player.ChangeHealth(-1);
+        }
+    }
 }
