@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemyController : MonoBehaviour
+public class DamageController : MonoBehaviour
 {
     //Collision Detection
     void OnTriggerStay2D(Collider2D other)
