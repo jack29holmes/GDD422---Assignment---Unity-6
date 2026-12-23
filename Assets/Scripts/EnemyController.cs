@@ -11,6 +11,9 @@ public class EnemyController : MonoBehaviour
     float timer;
     int direction = 1;
 
+    //Animation
+    Animator animator;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,6 +21,8 @@ public class EnemyController : MonoBehaviour
         rigidbody2d = GetComponent<Rigidbody2D>();
 
         timer = changeTime;
+
+        animator = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -32,12 +37,14 @@ public class EnemyController : MonoBehaviour
         }
     }
 
-    //Physics
+    //Physics and animation directions
     void FixedUpdate()
     {
         Vector2 position = rigidbody2d.position;
         position.x = position.x + speed * direction * Time.deltaTime;
         rigidbody2d.MovePosition(position);
+
+        animator.SetFloat("Move X", direction);
     }
 
     //Damaging the Player
