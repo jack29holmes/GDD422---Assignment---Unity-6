@@ -41,5 +41,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky 1
+    uniqueID: 81241037
+    locked: 0
+  - name: Deepground 2
+    uniqueID: 2033889693
+    locked: 0
+  - name: Background 3
+    uniqueID: 1224374741
+    locked: 0
+  - name: Player Level 4
+    uniqueID: 1810661813
+    locked: 0
+  - name: Foreground 5
+    uniqueID: 533711423
+    locked: 0
   m_RenderingLayers:
   - Default
