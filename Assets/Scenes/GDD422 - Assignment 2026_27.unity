@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 112492082}
   - component: {fileID: 112492081}
+  - component: {fileID: 112492083}
   m_Layer: 0
   m_Name: Background 3_0
   m_TagString: Untagged
@@ -185,7 +186,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 38, y: 20.875}
+  m_Size: {x: 3.04, y: 1.67}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -206,6 +207,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &112492083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112492080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3e42c468c6d9d428d022390e8fed7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 1771735507}
+  parallaxEffect: 0.6
 --- !u!1001 &191145081
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2997,15 +3012,15 @@ PrefabInstance:
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[1].m_Data
       value: 
-      objectReference: {fileID: -2147286482, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[2].m_Data
       value: 
-      objectReference: {fileID: 1091469482, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
+      objectReference: {fileID: -2147286482, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[3].m_Data
       value: 
-      objectReference: {fileID: -180038340, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
+      objectReference: {fileID: 1091469482, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[4].m_Data
       value: 
@@ -3013,11 +3028,11 @@ PrefabInstance:
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[5].m_Data
       value: 
-      objectReference: {fileID: 1915355882, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
+      objectReference: {fileID: -180038340, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[6].m_Data
       value: 
-      objectReference: {fileID: 1500460129, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
+      objectReference: {fileID: 1915355882, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[7].m_Data
       value: 
@@ -3029,7 +3044,7 @@ PrefabInstance:
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[9].m_Data
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1500460129, guid: 117a6a31d25cadf4792ccfe4122d07bc, type: 3}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileColorArray.Array.data[1].m_Data.a
       value: NaN
@@ -3744,7 +3759,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[1].m_RefCount
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[2].m_RefCount
@@ -3776,7 +3791,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[9].m_RefCount
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[100].second.m_TileIndex
@@ -5752,15 +5767,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[26].second.m_TileSpriteIndex
-      value: 6
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[27].second.m_TileSpriteIndex
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[28].second.m_TileSpriteIndex
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[29].second.m_TileSpriteIndex
@@ -5816,11 +5831,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[42].second.m_TileSpriteIndex
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[43].second.m_TileSpriteIndex
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_Tiles.Array.data[44].second.m_TileSpriteIndex
@@ -6376,7 +6391,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_AnimatedTiles.Array.data[2].second.m_AnimationSpeed
-      value: 12.000001
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 5531754564461248839, guid: 987aaced033ba3b4498080e7a63fb375, type: 3}
       propertyPath: m_AnimatedTiles.Array.data[3].second.m_AnimationSpeed
@@ -7021,6 +7036,7 @@ GameObject:
   m_Component:
   - component: {fileID: 488931320}
   - component: {fileID: 488931319}
+  - component: {fileID: 488931321}
   m_Layer: 0
   m_Name: Foreground 5_0
   m_TagString: Untagged
@@ -7098,6 +7114,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &488931321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 488931318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3e42c468c6d9d428d022390e8fed7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 1771735507}
+  parallaxEffect: 0.3
 --- !u!1001 &655051456
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7337,6 +7367,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1516709132}
   - component: {fileID: 1516709131}
+  - component: {fileID: 1516709133}
   m_Layer: 0
   m_Name: Deepground 2_0
   m_TagString: Untagged
@@ -7393,7 +7424,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 38, y: 22.875}
+  m_Size: {x: 3.04, y: 1.83}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -7414,6 +7445,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1516709133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1516709130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3e42c468c6d9d428d022390e8fed7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 1771735507}
+  parallaxEffect: 0.8
 --- !u!1001 &1675081973
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7505,6 +7550,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1712594229}
   - component: {fileID: 1712594228}
+  - component: {fileID: 1712594230}
   m_Layer: 0
   m_Name: Sky 1_0
   m_TagString: Untagged
@@ -7582,6 +7628,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1712594230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712594227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3e42c468c6d9d428d022390e8fed7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 1771735507}
+  parallaxEffect: 1
 --- !u!1 &1771735507 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2960180810196384357, guid: 50ba7a5ccd9340d4c896d9ef3b44be33, type: 3}
